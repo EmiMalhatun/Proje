@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\database",
+    "\\dotnet_api",
+    "\\dotnet_api\\obj\\Release\\net8.0",
+    "\\fastapi_ai"
+  ],
+  "SelectedNode": "\\dotnet_api\\SRWS_API.csproj",
+  "PreviewInSolutionExplorer": false
+}
